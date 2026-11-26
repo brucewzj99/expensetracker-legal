@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "release": "1.0.0-draft.1",
+  "status": "draft",
+  "effectiveDate": null,
+  "brands": {
+    "teleexpense": { "brandName": "TeleExpense Tracker", "privacyVersion": "1.0.0-draft.1", "termsVersion": "1.0.0-draft.1" },
+    "takofin": { "brandName": "TakoFin", "privacyVersion": "1.0.0-draft.1", "termsVersion": "1.0.0-draft.1" }
+  }
+}

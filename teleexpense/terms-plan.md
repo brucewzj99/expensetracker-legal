@@ -1,0 +1,1 @@
+TeleExpense may offer limited-feature trials, six-month and annual individual subscriptions, and couple subscriptions. The applicable plan, trial duration and features are presented when you sign up or purchase. Older or grandfathered plans may have different terms.

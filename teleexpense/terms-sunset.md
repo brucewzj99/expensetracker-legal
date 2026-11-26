@@ -1,0 +1,1 @@
+If TeleExpense is permanently discontinued, we may offer refunds, credits or alternative arrangements for active paid subscriptions, taking account of the unused paid period. Complimentary or reward-based extensions are not refundable, subject to applicable law.

@@ -1,0 +1,1 @@
+Payments are generally non-refundable. New users may request a refund under our seven-day satisfaction guarantee. Other refund requests are considered on a case-by-case basis. Complimentary or bonus extensions have no cash value.
