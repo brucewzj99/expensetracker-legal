@@ -6,7 +6,8 @@ Shared Markdown source for TeleExpense and TakoFin. The website projects retain 
 
 - `shared/privacy.md` and `shared/terms.md`: common clauses, with explicit placeholders for brand-specific sections.
 - `teleexpense/` and `takofin/`: product-specific content. Empty files are intentional where a clause does not apply.
-- `versions.json`: release state, effective date and separate document versions per brand.
+- `versions.json`: release state, last-updated date, effective date and separate document versions per brand.
+- `shared/website-privacy.md`: separate draft notice for website browsing and analytics; publish alongside the bot privacy policy when integrating the websites.
 - `scripts/render.mjs`: dependency-free Node.js renderer. Node 18+.
 
 Run `node scripts/render.mjs --preview` to assemble four review documents in `preview/`. A production render (`node scripts/render.mjs`) deliberately fails until the release is approved and marked published with an effective date. Generated files are not source files.
@@ -19,4 +20,4 @@ Run `node scripts/render.mjs --preview` to assemble four review documents in `pr
 4. Trigger the existing frontend deployments for an approved release only; confirm both deployed versions and the current legal URLs. If any deployment fails, keep the last working production deployment and coordinate release before the effective date.
 5. Preserve earlier legal versions, including previous brand-specific policies, in immutable snapshots accessible by version. A new version does not overwrite historic acceptance records.
 
-Do not commit credentials or customer information. Keep private approval notes outside a public repository. Draft release 1.0.0-draft.1 is not approved for publication.
+Do not commit credentials or customer information. Keep private approval notes outside a public repository. Draft release 1.0.0-draft.2, revised 26 November 2026, is not approved for publication. Confirm the effective date and publish the separate website privacy notice before replacing the existing website legal pages. Verify notice/consent requirements for recommendation processing before rollout.

@@ -1,1 +1,1 @@
-TakoFin offers monthly and annual subscriptions for individual use. Shared account usage and access transfers are not permitted. A limited operational grace period may be provided after expiry; it does not change the billing period or guarantee continued access.
+TakoFin subscriptions are for individual use. Shared account usage and access transfers are not permitted. Any operational grace period after expiry does not extend the purchased billing period or guarantee continued access.

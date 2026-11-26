@@ -1,17 +1,20 @@
 # Privacy Policy
 
-This policy explains how {{brand_name}} (the Service), operated by Youth Money Mojo SG (we, us), collects, uses and discloses personal data in connection with its website and Telegram-based personal finance tools.
+This policy explains how {{brand_name}} (the Service), operated by Youth Money Mojo SG (we, us), collects, uses and discloses personal data when you use its Telegram bot and related account, subscription and support services. Website browsing and analytics are addressed separately in our website privacy notice.
 
 ## 1. Information we collect
 
-Depending on your use of the Service, we may collect or process:
+We collect and process information needed to operate the Service, including:
 
 - Telegram account identifiers, display name, profile information, preferences and communications with the bot or support.
+- Subscription and account access records, referral or campaign information received by the bot, and technical and usage records for security, support and reliability.
+
+When you connect a Google Sheet, subscribe or use the relevant features, we also collect or process:
+
 - Your connected Google Sheet identifier, settings, categories, payment labels, and expense and income information needed for tracking, reports and automation.
 - Transaction descriptions, amounts, category and payment selections, and derived transaction patterns and statistics used for recommendations.
 - Recurring transaction settings, transaction-alert email content and forwarding details, and receipt images you submit.
 - Subscription, billing, referral and promotional information, including payment and subscription references supplied by our payment processor.
-- Website usage, referral or campaign information, browser identifiers and technical logs needed for analytics, security and reliability.
 
 {{privacy_data_addendum}}
 
@@ -25,7 +28,7 @@ We collect, use and disclose information as reasonably necessary to:
 - Maintain and improve recommendation accuracy, service functionality and reliability, including the pattern matching described below.
 - Manage accounts, subscriptions, payments, referrals and eligible promotions.
 - Respond to support requests, send service-related notices, troubleshoot issues, prevent misuse and protect the Service.
-- Understand website usage and referral performance, and meet applicable legal and regulatory obligations.
+- Measure referral and campaign performance, and meet applicable legal and regulatory obligations.
 
 We do not sell or rent personal data or disclose it to third parties for their unrelated marketing purposes.
 
@@ -37,33 +40,31 @@ We do not maintain a separate permanent copy of your complete transaction ledger
 
 Anyone with access to your Sheet may be able to view or edit its contents. You can revoke the Service's access through Google, although this will prevent features that depend on the Sheet from working.
 
-## 4. Recommendations and shared patterns
+## 4. Transaction recommendations
 
-We use transaction descriptions, amounts, category and payment labels, and historical selections to create and update a personal recommendation index. We may read historical records in your connected Sheet to build or refresh this index. The index contains derived patterns and statistics, rather than a complete copy of your transaction ledger.
+We use historical transaction descriptions, amounts, categories and payment selections from your connected Google Sheet to build and update recommendation patterns and statistics. We also use eligible transaction descriptions and category patterns across users of the same Service to improve category suggestions. Other users are not given access to your account or Google Sheet through this process.
 
-To improve category suggestions when personal history is insufficient, the Service may compare eligible descriptions and category patterns from multiple users of the same product. This is used to suggest a category from your own configured categories, not to provide other users access to your Sheet, account identity or individual transaction history.
-
-We apply filtering and masking intended to reduce identifying or sensitive information in these patterns and restrict access to the underlying records. These measures are not guaranteed to remove all personal information. Your original Sheet records are not changed by the filtering.
+We apply filtering and masking to reduce unnecessary personal information and restrict access to the underlying data. Filtering does not guarantee anonymisation or change your original Google Sheet records.
 
 ## 5. Email tracking, receipts and AI processing
 
-If you configure email-based tracking, transaction-alert emails sent or forwarded to your assigned tracking address may be processed to extract amounts, descriptions and other transaction details. Where supported, a transaction draft is sent to you for review. Email-derived transactions are added to your Sheet only after confirmation. This is not a direct connection to your bank account.
+If you configure email-based tracking, we process transaction-alert emails sent or forwarded to your assigned tracking address to extract amounts, descriptions and other transaction details. Where supported, a transaction draft is sent to you for review. Email-derived transactions are added to your Sheet only after confirmation. This is not a direct connection to your bank account.
 
-Where needed, external AI services may process transaction descriptions, category labels, email subjects and text, receipt images or spending information to extract details, suggest categories or generate insights. Not all recommendations use AI; some are based on rules and historical matching.
+We use external AI services for receipt reading, spending insights and eligible transaction extraction and categorisation. Depending on the feature, these services process receipt images, transaction descriptions, category labels, email subjects and text, or spending information. Other recommendations use rules and historical matching.
 
-We apply automated filtering to certain text before sending it to AI services to reduce unnecessary personal information. Filtering is best-effort and does not guarantee anonymisation. Receipt images and configured category labels may be sent without redaction. External AI providers may process and retain submitted information under their applicable terms, policies and settings. We do not guarantee zero retention by these providers.
+We apply automated filtering to certain text before sending it to AI services to reduce unnecessary personal information. Filtering is best-effort and does not guarantee anonymisation. Receipt images and configured category labels are not redacted by our text filtering process. External AI providers process submitted information under their applicable terms, policies and settings, including their retention practices.
 
 Only submit transaction alerts, receipts and information relevant to your expense tracking and which you are authorised to provide. Remove unnecessary sensitive details from images and other content where practical.
 
 ## 6. Service providers and disclosure
 
-We use third-party services as needed to operate the Service, including Telegram for messaging, Google Sheets and Drive for connected records, Supabase for operational data, Google Cloud and Vercel for hosting, Stripe for billing, Postmark for inbound email, OpenRouter and underlying AI providers for AI processing, and website analytics providers such as PostHog where enabled. Payment card details are handled by Stripe; we do not store full payment card details submitted at checkout.
+We use third-party services as needed to operate the Service, including Telegram for messaging, Google Sheets and Drive for connected records, Supabase for operational data, Google Cloud and Vercel for hosting, Stripe for billing, Postmark for inbound email, OpenRouter and underlying AI providers for AI processing. Payment card details are handled by Stripe; we do not store full payment card details submitted at checkout.
 
 We may also disclose information where required or authorised by law, to resolve disputes, enforce our terms, or address security incidents, fraud or misuse. Service providers may process information in Singapore or overseas. For transfers subject to Singapore's Personal Data Protection Act 2012 (PDPA), we will take the steps required by law to ensure comparable protection.
 
-## 7. Website analytics and storage
+## 7. Sharing and user-controlled information
 
-Where enabled, website analytics may record page visits, links clicked, campaign or referral information, random browser identifiers and website performance. Browser storage may be used to recognise visits and remember referrals. These website measurements are separate from the contents of your transaction ledger. Referral information may be passed to the bot to attribute signups. You can clear or restrict browser storage using your browser settings.
+You control who can access the records and reports you choose to share. Information you share outside the Service is subject to the settings and privacy practices of the recipient or platform.
 
 {{privacy_feature_addendum}}
 

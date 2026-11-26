@@ -6,6 +6,7 @@ const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const read = (path) => readFileSync(join(root, path), 'utf8').trim();
 const manifest = JSON.parse(read('versions.json'));
 const preview = process.argv.includes('--preview');
+if (!/^\d{4}-\d{2}-\d{2}$/.test(manifest.lastUpdated ?? '')) throw new Error('Missing revision date.');
 if (!preview && (manifest.status !== 'published' || !/^\d{4}-\d{2}-\d{2}$/.test(manifest.effectiveDate ?? ''))) {
   throw new Error('Unapproved release; use --preview for review only.');
 }
@@ -27,7 +28,7 @@ for (const [brand, config] of Object.entries(manifest.brands)) {
     if (content.includes('{{') || content.includes('}}')) throw new Error('Unresolved placeholder');
     const version = config[kind + 'Version'];
     if (!version) throw new Error('Missing version for ' + brand + '/' + kind);
-    const statusLine = preview ? '**Draft for review — not effective** · Version ' + version : 'Effective date: ' + manifest.effectiveDate + ' · Version ' + version;
+    const statusLine = (preview ? '**Draft for review — not effective**' : 'Effective date: ' + manifest.effectiveDate) + ' · Last updated: ' + manifest.lastUpdated + ' · Version ' + version;
     content = content.replace(/^(# .+)\n/, (_, heading) => heading + '\n\n' + statusLine + '\n');
     writeFileSync(join(dir, kind + '.md'), content.replace(/\n{3,}/g, '\n\n') + '\n');
   }

@@ -4,13 +4,13 @@ These terms govern your use of {{brand_name}} (the Service), operated by Youth M
 
 ## 1. Service and access
 
-The Service is a Telegram-based personal finance tool that helps you record and review expenses and income in your connected Google Sheet. Features and usage allowances depend on your plan and may include recurring entries, bank-alert email tracking, receipt reading, transaction suggestions, reports and insights. Some features require an active subscription, compatible Sheet or additional setup. Limited onboarding or demo access may be available without a paid subscription.
+The Service is a Telegram-based personal finance tool that helps you record and review expenses and income in your connected Google Sheet. All functional expense-tracking features require an active subscription or valid paid access. These terms apply to all subscription plans, including any paid trial. Paid trials provide limited features for the stated access period. Available features and requirements are communicated when you subscribe or use the Service. Certain features require a compatible Google Sheet or additional setup. Onboarding and simulated demonstrations do not provide live expense-tracking access.
 
 {{terms_plan_addendum}}
 
 ## 2. Subscriptions, payment and cancellation
 
-Recurring subscriptions renew automatically at the applicable billing interval unless cancelled before renewal. By choosing a recurring subscription, you authorise the payment processor to collect the charges presented at checkout, subject to the applicable renewal terms. One-time passes or trials do not automatically renew unless expressly disclosed at purchase.
+Recurring subscriptions renew automatically at the applicable billing interval unless cancelled before renewal. By choosing a recurring subscription, you authorise the payment processor to collect the charges presented at checkout, subject to the applicable renewal terms. Non-recurring paid access or paid trials do not automatically renew unless expressly disclosed at purchase.
 
 Stripe processes payments. The applicable price, billing currency, taxes, discounts and billing period are disclosed at checkout. Prices and promotions may change for new purchases. Any change to recurring charges will be communicated as required by law and applicable subscription terms. Existing paid access is not shortened merely because pricing changes.
 
@@ -34,7 +34,7 @@ Only provide information you are authorised to share, including when forwarding 
 
 ## 5. Recommendations, AI and financial information
 
-Transaction suggestions may be generated using historical matching, shared category patterns, automated rules or AI. Bank-alert parsing, receipt extraction, currency estimates, reports and insights may be incomplete, delayed or inaccurate. Check amounts, currencies, dates, descriptions, categories and payment methods before confirming or relying on any record, and reconcile your records against the original sources.
+We use historical matching, shared category patterns, automated rules and AI where appropriate to generate transaction suggestions. Bank-alert parsing, receipt extraction, currency estimates, reports and insights may be incomplete, delayed or inaccurate. Check amounts, currencies, dates, descriptions, categories and payment methods before confirming or relying on any record, and reconcile your records against the original sources.
 
 The Service is intended for personal recordkeeping and general spending awareness, not banking, accounting, financial, investment, legal or tax advice. We do not guarantee any financial outcome. You remain responsible for your records and decisions.
 
