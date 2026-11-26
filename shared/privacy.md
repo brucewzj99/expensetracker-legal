@@ -72,11 +72,13 @@ You control who can access the records and reports you choose to share. Informat
 
 We use reasonable safeguards, including access controls and encryption where appropriate, to protect personal data. No electronic system is completely secure. We will assess data breaches and make notifications where required by applicable law.
 
+Transaction review drafts expire after three days and are removed by scheduled cleanup. Limited operational records, including identifiers needed to prevent duplicate processing, are retained where necessary.
+
 We retain personal data only for as long as reasonably necessary for the purposes for which it was collected or for legitimate legal or business purposes, including service operation, billing records, dispute handling, security and abuse prevention. When retention is no longer necessary, we cease retaining it or remove the means of associating it with an individual, as required by applicable law. Retention by external platforms is also subject to their applicable policies and legal obligations.
 
 ## 9. Your choices and rights
 
-You may request access to or correction of personal data held by us, information about its use or disclosure as provided by law, or withdrawal of consent on reasonable notice. You may also request account deletion. These requests are subject to applicable legal requirements and exceptions; we may verify your identity before processing them.
+You may request access to or correction of personal data held by us, information about its use or disclosure as provided by law, or withdrawal of consent on reasonable notice. You may also request account deletion. We aim to complete verified account deletion requests within 30 days, subject to information we are required or permitted to retain for legitimate legal or business purposes. These requests are subject to applicable legal requirements and exceptions; we may verify your identity before processing them.
 
 If you withdraw consent, we will explain the likely consequences and stop the affected processing as required by law. Certain features or the Service may no longer be available. Information may be retained where authorised or required by law or necessary for legitimate retention purposes. Your own Google Sheet and content held independently by third-party platforms are not automatically deleted when your Service account is deleted.
 
@@ -84,4 +86,6 @@ If you withdraw consent, we will explain the likely consequences and stop the af
 
 We may update this policy to reflect changes in our services, data practices or applicable law. The current version and effective date will be published on our website. Where required, we will notify affected users and obtain consent before using personal data for a new purpose.
 
-For privacy questions, complaints, access, correction, withdrawal or deletion requests, contact our data protection contact at [youthmoneymojosg@gmail.com](mailto:youthmoneymojosg@gmail.com). Please identify the relevant Service and provide sufficient information to verify your account; do not send passwords or payment card details.
+We respond to access and correction requests as soon as reasonably practicable. If we cannot fulfil a request within 30 days of receiving it, we will inform you in writing within that period of the expected timeframe.
+
+For privacy questions, complaints, access, correction, withdrawal or deletion requests, contact our Data Protection Officer (DPO) at [youthmoneymojosg@gmail.com](mailto:youthmoneymojosg@gmail.com). Please identify the relevant Service and provide sufficient information to verify your account; do not send passwords or payment card details.

@@ -4,6 +4,8 @@ These terms govern your use of {{brand_name}} (the Service), operated by Youth M
 
 ## 1. Service and access
 
+You must be at least 18 years old and have the legal capacity to enter into these terms to use or subscribe to the Service.
+
 The Service is a Telegram-based personal finance tool that helps you record and review expenses and income in your connected Google Sheet. All functional expense-tracking features require an active subscription or valid paid access. These terms apply to all subscription plans, including any paid trial. Paid trials provide limited features for the stated access period. Available features and requirements are communicated when you subscribe or use the Service. Certain features require a compatible Google Sheet or additional setup. Onboarding and simulated demonstrations do not provide live expense-tracking access.
 
 {{terms_plan_addendum}}
@@ -61,6 +63,8 @@ We may update, replace, limit or discontinue features where reasonably necessary
 ## 9. Limitation of liability
 
 To the extent permitted by applicable law, the Service is provided as available and without guarantees of uninterrupted access, complete records or accurate automated outputs. We are not responsible for losses caused by your incorrect entries, unauthorised sharing, failure to review suggestions, or third-party events beyond our reasonable control, except to the extent liability is imposed by law.
+
+To the extent permitted by applicable law, our aggregate liability arising from or in connection with the Service is limited to the subscription fees attributable to three months of your paid access under the applicable subscription. Fees for billing periods other than monthly are prorated to calculate this amount; the cap does not exceed the fees actually paid for that access. This limitation does not reduce refunds expressly due under these terms.
 
 To the extent permitted by law, we exclude liability for indirect or consequential loss arising from use of the Service. Nothing in these terms excludes or restricts liability for fraud, death or personal injury caused by negligence, or any liability or consumer rights that cannot lawfully be excluded or restricted.
 

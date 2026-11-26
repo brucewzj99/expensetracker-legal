@@ -10,4 +10,4 @@ We use website hosting and analytics providers to process information for these 
 
 We apply reasonable safeguards and retain personal information only for as long as necessary for the purposes described or legitimate legal or business purposes. Service providers may process information overseas; we take steps required by applicable data protection law for such transfers. We do not sell or rent personal data or disclose it for unrelated third-party marketing.
 
-For questions, access or correction requests, withdrawal of consent or other privacy requests, contact [youthmoneymojosg@gmail.com](mailto:youthmoneymojosg@gmail.com). The applicable bot Privacy Policy explains our data protection contact, rights, retention and security practices in more detail.
+For questions, access or correction requests, withdrawal of consent or other privacy requests, contact our Data Protection Officer at [youthmoneymojosg@gmail.com](mailto:youthmoneymojosg@gmail.com). The applicable bot Privacy Policy explains our Data Protection Officer, rights, retention and security practices in more detail.

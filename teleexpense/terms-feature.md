@@ -4,7 +4,7 @@ Eligible activities, streaks, milestones, referrals or promotions may earn YMM C
 
 ### Couple access and shared tracking
 
-A couple subscription provides the access passes specified at purchase. Each participant must use their own authorised account. Shared Sheets and report links may expose information to other authorised recipients; you are responsible for deciding who receives access and obtaining any necessary permissions from participants.
+A couple subscription provides the access passes specified at purchase. Each participant must use their own authorised account. Shared Sheets and report links may expose information to other authorised recipients; you are responsible for deciding who receives access and obtaining any necessary permissions from participants. To the extent permitted by law, we are not responsible for the actions of people to whom you grant access, including their viewing, modification, deletion or redistribution of shared information, except to the extent we are responsible under applicable law.
 
 ### Affiliates
 

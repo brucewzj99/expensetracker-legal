@@ -1,1 +1,1 @@
-If TakoFin is permanently discontinued, users with remaining paid subscription time will receive a prorated refund based on unused paid access. Complimentary or bonus extensions are not refundable, subject to applicable law.
+If the Service is permanently discontinued, users with remaining paid access will receive a prorated refund based on the unused paid subscription days and the amount actually paid. Complimentary access, promotional extensions and reward-based extensions are not refundable, subject to applicable law.
