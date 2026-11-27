@@ -1,5 +1,9 @@
 # Legal document versions
 
+## 2.0.1 — 27 November 2026
+
+- Clarifies that Bruce operates both services in an individual capacity.
+
 ## 2.0.0 — 27 November 2026
 
 - Consolidates bot Privacy Policy and Terms & Conditions with product-specific clauses and a separate website privacy notice.

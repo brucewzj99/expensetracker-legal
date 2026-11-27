@@ -1,6 +1,6 @@
 # Terms & Conditions
 
-These terms govern your use of {{brand_name}} (the Service), operated by Youth Money Mojo SG (we, us). By accepting these terms or purchasing or using the Service after being given notice of them, you agree to the applicable terms. If you do not agree, do not use the Service. Our Privacy Policy explains how personal data is handled.
+These terms govern your use of {{brand_name}} (the Service), operated by Bruce (we, us). By accepting these terms or purchasing or using the Service after being given notice of them, you agree to the applicable terms. If you do not agree, do not use the Service. Our Privacy Policy explains how personal data is handled.
 
 ## 1. Service and access
 

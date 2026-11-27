@@ -1,6 +1,6 @@
 # Privacy Policy
 
-This policy explains how {{brand_name}} (the Service), operated by Youth Money Mojo SG (we, us), collects, uses and discloses personal data when you use its Telegram bot and related account, subscription and support services. Website browsing and analytics are addressed separately in our website privacy notice.
+This policy explains how {{brand_name}} (the Service), operated by Bruce (we, us), collects, uses and discloses personal data when you use its Telegram bot and related account, subscription and support services. Website browsing and analytics are addressed separately in our website privacy notice.
 
 ## 1. Information we collect
 

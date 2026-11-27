@@ -1,10 +1,10 @@
 # ExpenseTracker Legal
 
-This repository contains the shared source documents for the Privacy Policy and Terms & Conditions of TeleExpense and TakoFin, operated by Youth Money Mojo SG.
+This repository contains the shared source documents for the Privacy Policy and Terms & Conditions of TeleExpense and TakoFin, operated by Bruce.
 
 ## Latest document version
 
-**2.0.0** · 27 November 2026
+**2.0.1** · 27 November 2026
 
 Version information is maintained in [`versions.json`](versions.json). Changes are summarised in the [changelog](CHANGELOG.md).
 
