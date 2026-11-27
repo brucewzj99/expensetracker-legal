@@ -36,7 +36,7 @@ Only provide information you are authorised to share, including when forwarding 
 
 ## 5. Recommendations, AI and financial information
 
-We use historical matching, shared category patterns, automated rules and AI where appropriate to generate transaction suggestions. Bank-alert parsing, receipt extraction, currency estimates, reports and insights may be incomplete, delayed or inaccurate. Check amounts, currencies, dates, descriptions, categories and payment methods before confirming or relying on any record, and reconcile your records against the original sources.
+We use historical matching, automated rules and AI where appropriate to generate transaction suggestions. Where enabled, shared category patterns also support recommendations as described in our Privacy Policy. Bank-alert parsing, receipt extraction, currency estimates, reports and insights may be incomplete, delayed or inaccurate. Check amounts, currencies, dates, descriptions, categories and payment methods before confirming or relying on any record, and reconcile your records against the original sources.
 
 The Service is intended for personal recordkeeping and general spending awareness, not banking, accounting, financial, investment, legal or tax advice. We do not guarantee any financial outcome. You remain responsible for your records and decisions.
 
@@ -70,7 +70,7 @@ To the extent permitted by law, we exclude liability for indirect or consequenti
 
 ## 10. Changes, governing law and contact
 
-Updated terms will be published with a revised effective date. We will provide notice and obtain agreement where required for material changes. Changes do not retrospectively remove accrued rights or override applicable mandatory protections.
+Updated terms will be published with a revised effective date. We will provide notice and obtain agreement where required for material changes. For existing users, changes apply only after any required notice or agreement has been provided or obtained. Changes do not retrospectively remove accrued rights or override applicable mandatory protections.
 
 These terms are governed by the laws of Singapore, subject to any mandatory consumer protections that apply to you. Disputes may be brought before the courts of Singapore, without limiting any forum or remedy available under mandatory law.
 

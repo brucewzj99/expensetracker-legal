@@ -1,7 +1,5 @@
 # Website Privacy Notice
 
-**Draft for review — not effective** · Last updated: 2026-11-26
-
 This notice explains website browsing and analytics for TeleExpense and TakoFin, operated by Youth Money Mojo SG. Processing associated with the Telegram bots, subscription accounts and transaction tracking is described in the applicable bot Privacy Policy.
 
 When website analytics are enabled, we collect information about page visits, links clicked, referral or campaign information, browser identifiers and, where applicable, website performance. We use this information to understand website usage, measure referrals and improve the website. Browser storage is used for visit recognition and referral attribution where enabled; you can clear or restrict it in your browser settings.

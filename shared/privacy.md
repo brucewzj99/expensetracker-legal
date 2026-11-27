@@ -42,9 +42,9 @@ Anyone with access to your Sheet may be able to view or edit its contents. You c
 
 ## 4. Transaction recommendations
 
-We use historical transaction descriptions, amounts, categories and payment selections from your connected Google Sheet to build and update recommendation patterns and statistics. We also use eligible transaction descriptions and category patterns across users of the same Service to improve category suggestions. Other users are not given access to your account or Google Sheet through this process.
+We use historical transaction descriptions, amounts, categories and payment selections from your connected Google Sheet to build and update recommendation patterns and statistics. When shared recommendations are enabled, we use eligible merchant descriptions and category patterns from users of the same Service to improve category suggestions. Eligibility is based on merchant-pattern matching and filtering intended to exclude sensitive descriptions. Other users receive category suggestions, not access to your account or Google Sheet. We use personal data for this purpose only with the required consent or where otherwise permitted by applicable law.
 
-We apply filtering and masking to reduce unnecessary personal information and restrict access to the underlying data. Filtering does not guarantee anonymisation or change your original Google Sheet records.
+Where these privacy filters are enabled, we apply filtering and masking to reduce unnecessary personal information, such as identifiers and recipient names, and restrict access to the underlying data. Transaction descriptions can contain personal information and filtering does not guarantee anonymisation. These processes do not change your original Google Sheet records.
 
 ## 5. Email tracking, receipts and AI processing
 
@@ -52,7 +52,7 @@ If you configure email-based tracking, we process transaction-alert emails sent 
 
 We use external AI services for receipt reading, spending insights and eligible transaction extraction and categorisation. Depending on the feature, these services process receipt images, transaction descriptions, category labels, email subjects and text, or spending information. Other recommendations use rules and historical matching.
 
-We apply automated filtering to certain text before sending it to AI services to reduce unnecessary personal information. Filtering is best-effort and does not guarantee anonymisation. Receipt images and configured category labels are not redacted by our text filtering process. External AI providers process submitted information under their applicable terms, policies and settings, including their retention practices.
+Where automated text filtering is enabled, we apply it to certain text before sending it to AI services to reduce unnecessary personal information. Filtering is best-effort and does not guarantee anonymisation. Receipt images and configured category labels are outside the scope of this text filtering. External AI providers process submitted information under their applicable terms, policies and settings, including their retention practices.
 
 Only submit transaction alerts, receipts and information relevant to your expense tracking and which you are authorised to provide. Remove unnecessary sensitive details from images and other content where practical.
 
@@ -72,13 +72,13 @@ You control who can access the records and reports you choose to share. Informat
 
 We use reasonable safeguards, including access controls and encryption where appropriate, to protect personal data. No electronic system is completely secure. We will assess data breaches and make notifications where required by applicable law.
 
-Transaction review drafts expire after three days and are removed by scheduled cleanup. Limited operational records, including identifiers needed to prevent duplicate processing, are retained where necessary.
+Email transaction review drafts expire after three days; expired drafts are subject to scheduled cleanup. Limited operational records, including identifiers needed to prevent duplicate processing, are retained where necessary.
 
 We retain personal data only for as long as reasonably necessary for the purposes for which it was collected or for legitimate legal or business purposes, including service operation, billing records, dispute handling, security and abuse prevention. When retention is no longer necessary, we cease retaining it or remove the means of associating it with an individual, as required by applicable law. Retention by external platforms is also subject to their applicable policies and legal obligations.
 
 ## 9. Your choices and rights
 
-You may request access to or correction of personal data held by us, information about its use or disclosure as provided by law, or withdrawal of consent on reasonable notice. You may also request account deletion. We aim to complete verified account deletion requests within 30 days, subject to information we are required or permitted to retain for legitimate legal or business purposes. These requests are subject to applicable legal requirements and exceptions; we may verify your identity before processing them.
+You may request access to or correction of personal data held by us, information about its use or disclosure as provided by law, or withdrawal of consent on reasonable notice. You may also request account deletion. We aim to complete verified account deletion requests within 30 days, subject to applicable legal requirements, exceptions and legitimate retention needs. We may verify your identity before processing requests.
 
 If you withdraw consent, we will explain the likely consequences and stop the affected processing as required by law. Certain features or the Service may no longer be available. Information may be retained where authorised or required by law or necessary for legitimate retention purposes. Your own Google Sheet and content held independently by third-party platforms are not automatically deleted when your Service account is deleted.
 
