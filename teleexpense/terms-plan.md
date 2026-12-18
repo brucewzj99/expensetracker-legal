@@ -1,1 +1,1 @@
-Existing access arrangements remain subject to the applicable purchase terms and these general terms. Any paid trial has the feature limits and duration disclosed at purchase.
+TeleExpense no longer offers paid trials to new users. If you already purchased a paid trial, its original duration, feature limits and purchase terms still apply. Other existing access arrangements remain subject to the applicable purchase terms and these general terms.
