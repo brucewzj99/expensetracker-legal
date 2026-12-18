@@ -1,5 +1,9 @@
 # Legal document versions
 
+## 2.0.2 — 18 December 2026
+
+- Clarifies that TeleExpense no longer offers paid trials to new users and preserves the purchase terms for existing trials. No changes to TakoFin’s terms or either privacy policy.
+
 ## 2.0.1 — 27 November 2026
 
 - Clarifies that Bruce operates both services in an individual capacity.
