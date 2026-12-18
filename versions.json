@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "release": "2.0.2",
-  "status": "draft",
-  "effectiveDate": null,
+  "status": "published",
+  "effectiveDate": "2026-12-18",
   "brands": {
     "teleexpense": {
       "brandName": "TeleExpense Tracker",
