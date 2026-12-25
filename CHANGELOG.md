@@ -1,5 +1,10 @@
 # Legal document versions
 
+## 2.0.3 — 25 December 2026
+
+- Updates the shared bot Privacy Policy to identify Cloudflare Email Routing and Workers as the inbound transaction-alert email provider instead of Postmark.
+- Makes each brand’s existing seven-day refund guarantee prominent in its Terms & Conditions; refund eligibility and exclusions are unchanged.
+
 ## 2.0.2 — 18 December 2026
 
 - Clarifies that TeleExpense no longer offers paid trials to new users and preserves the purchase terms for existing trials. No changes to TakoFin’s terms or either privacy policy.

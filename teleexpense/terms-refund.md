@@ -1,1 +1,1 @@
-You may request a refund within seven days of payment by contacting support. Requests after seven days are considered at our discretion. YMM Coin redemptions, referral rewards, complimentary access and promotional extensions are not refundable or redeemable for cash.
+**7-day money-back guarantee:** You may request a refund within seven days of payment by contacting support. Requests after seven days are considered at our discretion. YMM Coin redemptions, referral rewards, complimentary access and promotional extensions are not refundable or redeemable for cash.
