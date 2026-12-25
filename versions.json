@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "release": "2.0.2",
+  "release": "2.0.3",
   "status": "published",
-  "effectiveDate": "2026-12-18",
+  "effectiveDate": "2026-12-25",
   "brands": {
     "teleexpense": {
       "brandName": "TeleExpense Tracker",
-      "privacyVersion": "2.0.1",
-      "termsVersion": "2.0.2"
+      "privacyVersion": "2.0.3",
+      "termsVersion": "2.0.3"
     },
     "takofin": {
       "brandName": "TakoFin",
-      "privacyVersion": "2.0.1",
-      "termsVersion": "2.0.1"
+      "privacyVersion": "2.0.3",
+      "termsVersion": "2.0.3"
     }
   },
-  "lastUpdated": "2026-12-18"
+  "lastUpdated": "2026-12-25"
 }

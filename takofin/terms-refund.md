@@ -1,1 +1,1 @@
-Payments are generally non-refundable. New users may request a refund under our seven-day satisfaction guarantee. Other refund requests are considered on a case-by-case basis. Complimentary or bonus extensions have no cash value.
+**7-day money-back guarantee for new users:** New users may request a refund within seven days of payment by contacting support. Other payments are generally non-refundable, and other refund requests are considered on a case-by-case basis. Complimentary or bonus extensions have no cash value.

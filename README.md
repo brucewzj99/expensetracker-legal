@@ -4,7 +4,7 @@ This repository contains the shared source documents for the Privacy Policy and 
 
 ## Latest document version
 
-**2.0.2** · 18 December 2026
+**2.0.3** · 25 December 2026
 
 Version information is maintained in [`versions.json`](versions.json). Changes are summarised in the [changelog](CHANGELOG.md).
 

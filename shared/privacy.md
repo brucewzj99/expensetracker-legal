@@ -58,7 +58,7 @@ Only submit transaction alerts, receipts and information relevant to your expens
 
 ## 6. Service providers and disclosure
 
-We use third-party services as needed to operate the Service, including Telegram for messaging, Google Sheets and Drive for connected records, Supabase for operational data, Google Cloud and Vercel for hosting, Stripe for billing, Postmark for inbound email, OpenRouter and underlying AI providers for AI processing. Payment card details are handled by Stripe; we do not store full payment card details submitted at checkout.
+We use third-party services as needed to operate the Service, including Telegram for messaging, Google Sheets and Drive for connected records, Supabase for operational data, Google Cloud and Vercel for hosting, Stripe for billing, Cloudflare Email Routing and Workers for receiving and processing inbound transaction-alert emails, OpenRouter and underlying AI providers for AI processing. Payment card details are handled by Stripe; we do not store full payment card details submitted at checkout.
 
 We may also disclose information where required or authorised by law, to resolve disputes, enforce our terms, or address security incidents, fraud or misuse. Service providers may process information in Singapore or overseas. For transfers subject to Singapore's Personal Data Protection Act 2012 (PDPA), we will take the steps required by law to ensure comparable protection.
 
